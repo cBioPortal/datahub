@@ -1,0 +1,4 @@
+cancer_study_identifier: dsrct_msk_2026
+type_of_cancer: dsrct
+name: Desmoplastic Small Round Cell Tumors (MSK, 2026)
+description: Targeted Sequencing of 110 desmoplastic small-round-cell tumors and their matched normals via MSK-IMPACT.
