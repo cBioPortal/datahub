@@ -23,7 +23,7 @@ jobs:
     env:
       # The validator matches cbioportal-core's validateData.py at the commit
       # it prints on its first line.
-      IMAGE: cbioportal/cbioportal-go:sha-4f1beed
+      IMAGE: cbioportal/cbioportal-go:sha-638e601
     steps:
       - uses: actions/checkout@v5
         with:
