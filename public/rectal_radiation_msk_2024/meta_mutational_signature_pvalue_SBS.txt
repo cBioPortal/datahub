@@ -5,6 +5,6 @@ datatype: LIMIT-VALUE
 stable_id: mutational_signature_pvalue
 profile_name: Mutational Signature P-Value
 profile_description: profile for pvalue of mutational signatures
-data_filename: data_mutational_signature_pvalue.txt
+data_filename: data_mutational_signature_pvalue_SBS.txt
 show_profile_in_analysis_tab: true
 generic_entity_meta_properties: NAME
