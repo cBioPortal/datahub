@@ -1,6 +1,6 @@
 type_of_cancer: rms
 cancer_study_identifier: soft_tissue_myod1_msk_2025
-name: Soft Tissue Sarcoma (MSK, Sci Adv 2025)
+name: MYOD1-mutant Spindle Cell Rhabdomyosarcoma (MSK, Sci Adv 2026)
 description: Targeted sequencing on 20 MYOD1-mutant spindle cell/sclerosing rhabdomyosarcoma tumors and their matched normals using MSK-IMPACT.
 citation: Dermawan JK et al. Sci Adv 2026
 pmid: 41758938
